@@ -1,3 +1,0 @@
-C:/Users/shubh/Desktop/flappy/build/CMakeFiles/game.dir
-C:/Users/shubh/Desktop/flappy/build/CMakeFiles/ALL_BUILD.dir
-C:/Users/shubh/Desktop/flappy/build/CMakeFiles/ZERO_CHECK.dir
